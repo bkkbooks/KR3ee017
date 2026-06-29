@@ -1,0 +1,207 @@
+canonical_identifier: bkk:krp/KR3ee017/v1
+canonical_location: https://kanripo.org/bkk/KR3ee017/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 針經指南
+  identifiers:
+    krp: KR3ee017
+  tags:
+    kr-categories: KR3ee
+    tls-dates: dat04310
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ee017.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ee017_000.yaml, hash: 'sha256:4d34a7586c5fcb6e23ffa7d011f64045fd7002c898d56482ea2f242715d4f063'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ee017_000.markers.yaml, hash: 'sha256:ae6d695d03dfea666c049bcf20b25516787321da52ef36099a2106c15f99b8a3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 331
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d10.h1s1
+    span:
+    - front
+    - 331
+    - 611
+  label: 流注八穴序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d16.h1s1
+    span:
+    - front
+    - 611
+    - 957
+  label: 針灸避忌太一之圖序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d19.h1s1
+    span:
+    - front
+    - 957
+    - 1313
+  label: 竇漢卿流注指要後序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d3.h1s1
+    span:
+    - body
+    - 0
+    - 1430
+  label: 針經標幽賦
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d4.h1s1
+    span:
+    - body
+    - 1430
+    - 2073
+  label: 流注通玄指要賦
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d5.h1s1
+    span:
+    - body
+    - 2073
+    - 2480
+  label: 針經直說
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d6.h1s1
+    span:
+    - body
+    - 2480
+    - 2643
+  label: 絡說
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d7.h1s1
+    span:
+    - body
+    - 2643
+    - 2680
+  label: 交經辨
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d8.h1s1
+    span:
+    - body
+    - 2680
+    - 3007
+  label: 氣血問答
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d9.h1s1
+    span:
+    - body
+    - 3007
+    - 3902
+  label: 手足三陰三陽表裡支幹配合
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d11.h1s1
+    span:
+    - body
+    - 3902
+    - 5665
+  label: 定八穴所在
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d12.h1s1
+    span:
+    - body
+    - 5665
+    - 7239
+  label: 真言補瀉手法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d13.h1s1
+    span:
+    - body
+    - 7239
+    - 7398
+  label: 夫婦配合
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d14.h1s1
+    span:
+    - body
+    - 7398
+    - 7523
+  label: 古法流注
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d15.h1s1
+    span:
+    - body
+    - 7523
+    - 7659
+  label: 雜忌法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d17.h1s1
+    span:
+    - body
+    - 7659
+    - 7889
+  label: 冬至葉蟄宮說
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee017_jc_000-d18.h1s1
+    span:
+    - body
+    - 7889
+    - 9760
+  label: 附針灸雜說
+  type: section
+  level: 1
+hash: sha256:fe7b2ae4683ea9bef0633e10e375ca9f7a64b55227957afc385f79253149b230
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
