@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ee017_000.yaml, hash: 'sha256:4d34a7586c5fcb6e23ffa7d011f64045fd7002c898d56482ea2f242715d4f063'}
+  - {seq: 0, filename: KR3ee017_000.yaml, hash: 'sha256:bec89f1f4dbecca7153c87f176b69b4b9e4f34e39441328897c9572f96a33078'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ee017_000.markers.yaml, hash: 'sha256:ae6d695d03dfea666c049bcf20b25516787321da52ef36099a2106c15f99b8a3'}
+  - {seq: 0, role: markers, filename: assets/KR3ee017_000.markers.yaml, hash: 'sha256:8e38d528b88a12d156b15137674fbe17b6a29958a0e7e30df89404601cb33390'}
 table_of_contents:
 - ref:
     seq: 0
@@ -201,7 +201,4 @@ table_of_contents:
   label: 附針灸雜說
   type: section
   level: 1
-hash: sha256:fe7b2ae4683ea9bef0633e10e375ca9f7a64b55227957afc385f79253149b230
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:4800c314a27a0824b1ba6b3f1acc57d28c63e44cc42182b8b1ce758203254cd5
