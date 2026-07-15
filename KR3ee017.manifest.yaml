@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ee017/v1
 canonical_location: https://kanripo.org/bkk/KR3ee017/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 針經指南
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ee017_000.yaml, hash: 'sha256:bec89f1f4dbecca7153c87f176b69b4b9e4f34e39441328897c9572f96a33078'}
+  - {seq: 0, filename: KR3ee017_000.yaml, hash: 'sha256:45da8bcdc8d9de0fa742489a96a06135dea9b27d14e5e4378f69ab0c66674594'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ee017_000.markers.yaml, hash: 'sha256:8e38d528b88a12d156b15137674fbe17b6a29958a0e7e30df89404601cb33390'}
+  - {seq: 0, role: markers, filename: assets/KR3ee017_000.markers.yaml, hash: 'sha256:db08772f3abc4b90836186a9d3e2a86a769a906f1403d8b0547246cd3db11511'}
 table_of_contents:
 - ref:
     seq: 0
@@ -201,4 +201,7 @@ table_of_contents:
   label: 附針灸雜說
   type: section
   level: 1
-hash: sha256:4800c314a27a0824b1ba6b3f1acc57d28c63e44cc42182b8b1ce758203254cd5
+hash: sha256:e6f59f6b5ac6053c55b981db9b45e28f35969d6c110ea51680020ce6303eca92
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
