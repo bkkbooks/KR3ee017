@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ee017_000.yaml, hash: 'sha256:45da8bcdc8d9de0fa742489a96a06135dea9b27d14e5e4378f69ab0c66674594'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ee017_000.markers.yaml, hash: 'sha256:db08772f3abc4b90836186a9d3e2a86a769a906f1403d8b0547246cd3db11511'}
+  - {seq: 0, role: markers, filename: assets/KR3ee017_000.markers.yaml, hash: 'sha256:90fc4d1b9ea212dc495321d24c63201328a9b9bfcfcee429be18b22017a2d528'}
 table_of_contents:
 - ref:
     seq: 0
@@ -201,7 +201,7 @@ table_of_contents:
   label: 附針灸雜說
   type: section
   level: 1
-hash: sha256:e6f59f6b5ac6053c55b981db9b45e28f35969d6c110ea51680020ce6303eca92
+hash: sha256:e2b8b4ff5ac9ea4c8c4a5da79c64e29e4bc9fcf6f41ccf33b7982f143edf8820
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

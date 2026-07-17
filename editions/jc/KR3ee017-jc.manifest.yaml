@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ee017_000-jc.yaml, hash: 'sha256:bec89f1f4dbecca7153c87f176b69b4b9e4f34e39441328897c9572f96a33078'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ee017_000-jc.markers.yaml, hash: 'sha256:313b82d99013937f62bdc2dca2ee8b46e2e6c08fd74e0bb4c229c727e966b646'}
+  - {seq: 0, role: markers, filename: assets/KR3ee017_000-jc.markers.yaml, hash: 'sha256:ab5bc3d50e7d2c3c2c478e631271f02e50df63ce0e179f0677764d6209865f64'}
 table_of_contents:
 - ref:
     seq: 0
@@ -201,4 +201,4 @@ table_of_contents:
   label: 附針灸雜說
   type: section
   level: 1
-hash: sha256:18a76f198b2f4f0933a6a12defea8b4fcb5b601c9c586f9713f6cdaa9ff3dd31
+hash: sha256:c23956715ad6f3800db39ad2456776cb4b554191fbf2265dede6c19ee52760cd
